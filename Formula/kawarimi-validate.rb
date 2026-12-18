@@ -1,11 +1,11 @@
 class KawarimiValidate < Formula
   desc "Fail on structural mock/scenario JSON issues that runtime only warns about."
   homepage "https://github.com/novr/Kawarimi"
-  version "5.7.0"
+  version "5.8.0"
   license "MIT"
 
-  url "https://github.com/novr/Kawarimi/releases/download/v5.7.0/kawarimi-validate_5.7.0_darwin.tar.gz"
-  sha256 "dd33ee4aeb4e1a3f5a141e12c47173f22d1620198a5d1c00803720f0efb60eed"
+  url "https://github.com/novr/Kawarimi/releases/download/v5.8.0/kawarimi-validate_5.8.0_darwin.tar.gz"
+  sha256 "41eb23089b51d27284a78c3ce1eb6305b3b4f78278e835ed47161a159b9645f8"
   depends_on :macos
 
   def install
