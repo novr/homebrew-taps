@@ -1,11 +1,11 @@
 class Utsusemi < Formula
   desc "Ephemeral self-hosted GitHub Actions runners for Apple Silicon Macs"
   homepage "https://github.com/novr/Utsusemi"
-  version "0.33.0"
+  version "0.33.1"
   license "MIT"
 
-  url "https://github.com/novr/Utsusemi/releases/download/v0.33.0/utsusemi_0.33.0_darwin.tar.gz"
-  sha256 "7c91be10ab111e0caf56765c129187b3fc395b90bb6706ddd8db3d90eb989def"
+  url "https://github.com/novr/Utsusemi/releases/download/v0.33.1/utsusemi_0.33.1_darwin.tar.gz"
+  sha256 "f4a0fe5d691aa743bc326d6589bc0def8cc2a33db0c8c2e3e54f838465142ccd"
   depends_on :macos
 
   def install
